@@ -7,6 +7,11 @@ OpenPlanetarium is offline-first: all star, constellation, and deep-sky data is 
 
 ## Download
 
+Mobile builds are available on the app stores:
+
+- **iOS**: [App Store](https://apps.apple.com/us/app/open-planetarium/id6799616519)
+- **Android**: [Google Play](https://play.google.com/store/apps/details?id=agency.catsai.openplanetarium)
+
 Prebuilt binaries are available on the [Releases page](https://github.com/kenyasue/OpenPlanetarium/releases):
 
 - **Windows**: download `OpenPlanetarium-<version>-windows-x64.zip` from the [latest release](https://github.com/kenyasue/OpenPlanetarium/releases/latest), unzip it anywhere, and run `open_planetarium.exe` (keep the exe together with the DLLs and `data/` folder in the zip)
