@@ -5,6 +5,13 @@ Built with Flutter, running on **Windows, macOS, Linux, Android, and iOS** from 
 
 OpenPlanetarium is offline-first: all star, constellation, and deep-sky data is bundled, so the full sky works without a network connection. Survey imagery and extended catalogs can be downloaded on demand.
 
+<p align="center">
+  <img src="android/fastlane/metadata/android/en-US/images/phoneScreenshots/01.png" alt="Sky view with constellations" width="22%" />
+  <img src="android/fastlane/metadata/android/en-US/images/phoneScreenshots/03.png" alt="DSS survey overlay" width="22%" />
+  <img src="android/fastlane/metadata/android/en-US/images/phoneScreenshots/05.png" alt="Field-of-view simulator" width="22%" />
+  <img src="android/fastlane/metadata/android/en-US/images/phoneScreenshots/08.png" alt="Observing location picker" width="22%" />
+</p>
+
 ## Download
 
 Mobile builds are available on the app stores:
